@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New Year's Eve Party</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>New Year's Eve 🎉</h1>
+<p>Thursday, December 31 · Time TBA<br>San Francisco · Address shared directly</p>
+<p>Come ring in 2027. More details soon.</p>
+<form id="rsvp">
+<label>Name <input name="name" required maxlength="80" autocomplete="name"></label>
+<label>Coming?
+<select name="attending">
+<option value="yes">Yes</option>
+<option value="maybe">Maybe</option>
+<option value="no">No</option>
+</select>
+</label>
+<label>Extra guests <input name="plus_ones" type="number" min="0" max="5" value="0"></label>
+<label>Note (optional) <textarea name="note" maxlength="500"></textarea></label>
+<label>Mobile number (optional) <input name="phone" type="tel" maxlength="30" autocomplete="tel"></label>
+<label class="check"><input type="checkbox" name="sms_consent"> Text me reminders about Jack's New Year's Eve party. A few messages in total. Message and data rates may apply. Reply STOP to opt out, HELP for help. Not required to RSVP.</label>
+<button>Send RSVP</button>
+<p id="status" role="status"></p>
+</form>
+<footer>
+<h2>Privacy and texting terms</h2>
+<p>RSVPs are stored in Supabase and seen only by the host. Phone numbers and texting consent are used only for messages about this party, and are never sold or shared with third parties for marketing. Reply STOP at any time to stop texts.</p>
+</footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
